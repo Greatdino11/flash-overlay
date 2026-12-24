@@ -1,0 +1,27 @@
+# Space
+Closest planet to the Sun	Mercury
+Largest planet in the solar system	Jupiter
+Galaxy the Sun belongs to	The Milky Way
+Star nearest to the Sun	Proxima Centauri
+Boundary around a black hole that nothing can leave	Event horizon
+Spiral galaxy expected to meet the Milky Way	Andromeda
+What a star like the Sun leaves behind when it dies	A white dwarf
+Pluto is the largest planet	False
+# Cells
+Part of the cell that holds its DNA	Nucleus
+Where a cell makes most of its ATP	Mitochondria
+What reads mRNA and builds proteins	Ribosome
+Molecule that carries energy around the cell	ATP
+Water moving across a membrane	Osmosis
+Pigment that makes leaves green	Chlorophyll
+A cell splitting into two identical cells	Mitosis
+Plant cells have a cell wall	True
+# Computers
+Data structure where the last item in is the first out	Stack
+Data structure where the first item in is the first out	Queue
+Number of bits in a byte	8
+Search that halves a sorted list each step	Binary search
+A function that calls itself	Recursion
+Maps a key to a value in about constant time	Hash table
+Smallest unit of information	Bit
+HTTP status for a missing page	404
